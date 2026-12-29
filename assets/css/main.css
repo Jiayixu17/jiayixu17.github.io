@@ -5,27 +5,31 @@ html {
 /* ───────── 主题变量 ───────── */
 :root {
   /* 日间主题（默认） */
-  --bg: #e5e7eb;
-  --bg-card: #ffffff;
-  --text: #272238;
-  --muted: #3d5a80;
-  --accent: #293241;
-  --accent-soft: #ee6c4d;
-  --border: #e5e7eb;      /* 卡片边框，浅灰 */
-  --highlight: #ee6c4d;
+  --bg: #f6f4ee;
+  --bg-card: #fffefa;
+  --text: #21332c;
+  --muted: #49645a;
+  --accent: #234c3e;
+  --accent-soft: #a8c2a6;
+  --link: #234c3e;
+  --link-hover: #17684c;
+  --border: #dce5d9;
+  --highlight: #bde3b0;
   --max-width: 1200px;
 }
 
 /* 夜间主题（data-theme="dark" 时覆盖） */
 :root[data-theme="dark"] {
-  --bg: #0b1020;
-  --bg-card: #111827;
-  --text: #e5e7eb;
-  --muted: #9ca3af;
-  --accent: #1f2937;       /* 深灰蓝导航&主色 */
-  --accent-soft: #f97316;  /* 暖橙强调线 */
-  --border: #374151;
-  --highlight: #fb923c;    /* 高亮橙色 */
+  --bg: #101b17;
+  --bg-card: #1a2922;
+  --text: #edf4ec;
+  --muted: #b7cbbb;
+  --accent: #183d30;
+  --accent-soft: #80aa86;
+  --link: #bde3b0;
+  --link-hover: #d5efc8;
+  --border: #345346;
+  --highlight: #bde3b0;
 }
 
 /* ───────── RESET ───────── */
@@ -49,7 +53,7 @@ body {
 }
 
 a {
-  color: var(--accent);
+  color: var(--link);
   text-decoration: none;
 }
 a:hover {
@@ -319,7 +323,7 @@ li {
   margin-left: 4px;
   font-size: 1.35em;
   display: inline-block;
-  color: var(--accent);
+  color: var(--link);
   transform: translateX(0) rotate(0deg);
   transform-orign: 50% 50%;
   transition: transform 0.3s ease;
@@ -354,7 +358,7 @@ li {
   margin-top: 2px;
   margin-left: 16px;               /* 和 .project-details 一致 */
   font-size: 0.9em;
-  color: var(--accent);
+  color: var(--link);
   font-style: italic;
 }
 
@@ -363,13 +367,13 @@ li {
   margin-top: 6px;
   padding: 6px 10px;
   border-radius: 6px;
-  background-color: rgba(238, 108, 77, 0.16);
+  background-color: rgba(168, 194, 166, 0.18);
   font-size: 0.95em;
   color: var(--muted);
 }
 
 :root[data-theme="dark"] .project-extra {
-  background-color: rgba(249, 115, 22, 0.18);
+  background-color: rgba(128, 170, 134, 0.2);
 }
 
 .project-extra-line + .project-extra-line {
@@ -378,7 +382,7 @@ li {
 
 .project-venue {
   font-style: italic;
-  color: var(--accent);
+  color: var(--link);
 }
 
 /* Publications & Education 列表 */
@@ -452,7 +456,7 @@ li {
 }
 
 .personal-project-link:hover {
-  color: var(--highlight);
+  color: var(--link-hover);
 }
 
 @media (max-width: 760px) {
@@ -530,9 +534,9 @@ a,
 /* 导师 / 合作者链接样式 */
 .coauthor {
   font-style: italic;                       /* 斜体 */
-  color: var(--accent);                     /* 和整体主色一致 */
+  color: var(--link);
   text-decoration: none;                    /* 去掉默认下划线 */
-  border-bottom: 1px dashed var(--accent);  /* 底部虚线 */
+  border-bottom: 1px dashed var(--link);
   padding-bottom: 1px;
 }
 
